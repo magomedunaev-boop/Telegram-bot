@@ -1,2 +1,4 @@
-aiogram
-flask
+aiogram==3.4.1
+flask==3.0.2
+yt-dlp==2024.3.10
+
